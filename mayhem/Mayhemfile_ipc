@@ -1,0 +1,8 @@
+project: savantenvs/hyprsunset
+target: ipc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ipc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ipc
+    libfuzzer: true
